@@ -1,0 +1,120 @@
+{
+  "clonedAt": "2026-12-17T11:09:09.307Z",
+  "rootUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+  "host": "remix-remix-yann-web-upgraded-v3-9624.ai.studio",
+  "title": "Roblox Home",
+  "rewrittenLinks": true,
+  "totalFiles": 10,
+  "files": [
+    {
+      "id": "a798547",
+      "localPath": "index.html",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 1837,
+      "status": 200,
+      "discoveredFrom": "Root URL",
+      "isText": true
+    },
+    {
+      "id": "fb08247",
+      "localPath": "favicon.ico",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/favicon.ico",
+      "category": "image",
+      "mimeType": "image/x-icon",
+      "size": 17316,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": false
+    },
+    {
+      "id": "e27d630",
+      "localPath": "manifest.webmanifest",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/manifest.webmanifest",
+      "category": "data",
+      "mimeType": "application/manifest+json",
+      "size": 710,
+      "status": 200,
+      "discoveredFrom": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "isText": true
+    },
+    {
+      "id": "3f6f112",
+      "localPath": "apple-touch-icon.png",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/apple-touch-icon.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 1289,
+      "status": 200,
+      "discoveredFrom": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "isText": false
+    },
+    {
+      "id": "00d2dee",
+      "localPath": "icon.svg",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/icon.svg",
+      "category": "image",
+      "mimeType": "image/svg+xml",
+      "size": 338,
+      "status": 200,
+      "discoveredFrom": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "isText": true
+    },
+    {
+      "id": "934deae",
+      "localPath": "api/s/v2/g/b/b81ec35b2559af44e722e245ad5cfbe5.js",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/api/s/v2/g/b/b81ec35b2559af44e722e245ad5cfbe5.js",
+      "category": "js",
+      "mimeType": "application/javascript",
+      "size": 903744,
+      "status": 200,
+      "discoveredFrom": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "isText": true
+    },
+    {
+      "id": "58e930d",
+      "localPath": "_external/challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+      "originalUrl": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+      "category": "js",
+      "mimeType": "application/javascript",
+      "size": 90678,
+      "status": 200,
+      "discoveredFrom": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/",
+      "isText": true
+    },
+    {
+      "id": "a70f097",
+      "localPath": "pwa-maskable-512x512.png",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/pwa-maskable-512x512.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 3760,
+      "status": 200,
+      "discoveredFrom": "manifest.webmanifest",
+      "isText": false
+    },
+    {
+      "id": "98892a4",
+      "localPath": "pwa-512x512.png",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/pwa-512x512.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 6190,
+      "status": 200,
+      "discoveredFrom": "manifest.webmanifest",
+      "isText": false
+    },
+    {
+      "id": "07f196c",
+      "localPath": "pwa-192x192.png",
+      "originalUrl": "https://remix-remix-yann-web-upgraded-v3-9624.ai.studio/pwa-192x192.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 1947,
+      "status": 200,
+      "discoveredFrom": "manifest.webmanifest",
+      "isText": false
+    }
+  ]
+}
